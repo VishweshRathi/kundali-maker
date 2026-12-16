@@ -19,8 +19,8 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-BOrIARfz.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CJjQtyJD.css">
+    <script type="module" crossorigin src="./assets/index-CxRvnA5h.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-TSBaIfhG.css">
   </head>
   <body>
     <!-- Startup splash: plain HTML and CSS so it animates before any script arrives; main.tsx fades it out. -->
@@ -199,19 +199,29 @@
           transform: translateY(-5px);
         }
       }
-      /* Reduced motion: nothing turns or rises; the signs fade in, the Om glows and the dots pulse. */
+      @keyframes splash-fade {
+        from {
+          opacity: 0;
+        }
+      }
+      /* Reduced motion (often on in iPhones): still animated, but gentler. Text fades in without sliding and the
+         rings turn more slowly. */
       @media (prefers-reduced-motion: reduce) {
-        #splash .zodiac,
-        #splash .ring i,
         #splash .stage,
         #splash .welcome,
         #splash .name,
         #splash .note {
-          animation: none !important;
+          animation-name: splash-fade;
+        }
+        #splash .ring i {
+          animation-duration: 3.2s;
+        }
+        #splash .ring i:nth-child(2) {
+          animation-duration: 4.6s;
         }
       }
     </style>
-    <div id="splash" role="status" aria-live="polite">
+    <div id="splash" role="status" aria-live="polite" data-motion>
       <div class="stage" aria-hidden="true">
         <div class="zodiac">
           <span style="--i: 0">♈&#xFE0E;</span><span style="--i: 1">♉&#xFE0E;</span
