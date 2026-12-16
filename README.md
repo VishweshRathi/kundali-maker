@@ -8,7 +8,7 @@ panchang and a PDF report, in English and Hindi.
 Charts are computed in your browser; the site has no server of its own. Place search looks up the typed place name with
 the Open-Meteo geocoding service.
 
-This repository holds only the built website; it is published from a private source repository.
+This repository holds only the built website. It is deployed automatically from a private source repository.
 
 ## Credits
 
