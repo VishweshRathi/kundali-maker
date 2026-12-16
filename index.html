@@ -19,8 +19,8 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-ZEOYuEH1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cp0UQkzf.css">
+    <script type="module" crossorigin src="./assets/index-Dv_nxqyC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJjQtyJD.css">
   </head>
   <body>
     <!-- Startup splash: plain HTML and CSS so it animates before any script arrives; main.tsx fades it out. -->
@@ -199,12 +199,15 @@
           transform: translateY(-5px);
         }
       }
+      /* Reduced motion: nothing turns or rises; the signs fade in, the Om glows and the dots pulse. */
       @media (prefers-reduced-motion: reduce) {
-        #splash * {
+        #splash .zodiac,
+        #splash .ring i,
+        #splash .stage,
+        #splash .welcome,
+        #splash .name,
+        #splash .note {
           animation: none !important;
-        }
-        #splash .zodiac span {
-          opacity: 0.85;
         }
       }
     </style>
